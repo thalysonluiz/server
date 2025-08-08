@@ -8,6 +8,13 @@
       "when": 1754250600401,
       "tag": "0000_chief_black_bolt",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1754675265656,
+      "tag": "0001_dizzy_loa",
+      "breakpoints": true
     }
   ]
 }
