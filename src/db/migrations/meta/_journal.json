@@ -15,6 +15,13 @@
       "when": 1754675265656,
       "tag": "0001_dizzy_loa",
       "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1754681171356,
+      "tag": "0002_loud_lily_hollister",
+      "breakpoints": true
     }
   ]
 }
